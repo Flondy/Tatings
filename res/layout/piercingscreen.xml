@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000" >
+
+    <View
+        android:id="@+id/tattoscreenView1"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:layout_centerHorizontal="true" />
+
+    <Button
+        android:id="@+id/piercingscreenButton1"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_toRightOf="@id/tattoscreenView1"
+        android:background="@drawable/piercingh_selector"
+        android:onClick="switchtopiercings" />
+
+    <Button
+        android:id="@+id/piercingscreenButton2"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_toLeftOf="@id/tattoscreenView1"
+        android:background="@drawable/tattooh_selector"
+        android:onClick="switchtotattoos" />
+
+    <ScrollView
+        android:id="@+id/piercingsscrollview"
+        android:layout_width="match_parent"
+        android:layout_height="450dp"
+        android:layout_below="@id/tattoscreenView1" />
+
+    <ScrollView
+        android:id="@+id/adscrollview2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_below="@id/piercingsscrollview"
+        android:layout_centerHorizontal="true" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_alignBottom="@id/piercingscreenButton1"
+        android:layout_alignParentRight="true"
+        android:layout_toRightOf="@id/tattoscreenView1"
+        android:background="#00A7FE" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_alignBottom="@id/piercingscreenButton2"
+        android:layout_alignParentLeft="true"
+        android:layout_toLeftOf="@id/tattoscreenView1" />
+
+</RelativeLayout>

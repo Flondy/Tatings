@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000" >
+
+    <TextView
+        android:id="@+id/hochladenTextView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="center_horizontal"
+        android:text="Du willst das wir dein Pircing oder dein Tattoo in unsere App aufnehmen ?"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/hochladenTextView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/hochladenTextView1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="40dp"
+        android:gravity="center_horizontal"
+        android:text="Dann gehe jetzt so vor :"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/hochladenTextView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/hochladenTextView2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:gravity="center_horizontal"
+        android:text="- Mache ein Foto deines Pircings oder Tattos welches du hochladen möchtest."
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/hochladenTextView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/hochladenTextView3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:gravity="center_horizontal"
+        android:text="- Falls du bereits Fotos hast dann kannst du die selbstverständlich auch nehmen."
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/hochladenTextView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/hochladenTextView4"
+        android:layout_centerHorizontal="true"
+        android:gravity="center_horizontal"
+        android:text="- Gehe sicher das du keine pornographischen Bilder hochladen möchtest."
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/hochladenTextView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/hochladenTextView5"
+        android:layout_marginTop="10dp"
+        android:gravity="center_horizontal"
+        android:text="- Klicke unten auf den Button und wähle deinen Email CLient und dann die Bilder die du gerne hochladenm willst als Anhang. Der Rest wird automatisch ausgefüllt du musst nurnoch auf senden drücken."
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/hochladencontentTextView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/hochladenTextView6"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:layout_marginTop="50dp"
+        android:gravity="center_horizontal"
+        android:text="❗❗❗Achtung❗❗❗"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FC0E00"
+        android:textSize="25sp" />
+
+    <TextView
+        android:id="@+id/hochladencontentTextView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/hochladencontentTextView1"
+        android:layout_marginBottom="10dp"
+        android:gravity="center_horizontal"
+        android:text="Mit dem absenden der Email gibst du uns automatisch die Berechtigung die Bilder online zu stellen !"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FC0E00" />
+
+    <TextView
+        android:id="@+id/hochladencontentTextView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/hochladencontentTextView2"
+        android:gravity="center_horizontal"
+        android:text="Also prüfe vorher bitte ob du das auch wirklich willst !"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FC0E00" />
+
+    <Button
+        android:id="@+id/ladeButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_below="@id/hochladencontentTextView3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/onlybutton_selector"
+        android:onClick="hochladen"
+        android:text="Bild hochladen !"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#005CF5" />
+
+</RelativeLayout>

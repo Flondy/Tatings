@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF" >
+
+    <TextView
+        android:id="@+id/entwickTextView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/entwickTextView2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="Dann bewerte sie doch bitte positiv in Google Play :)"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/entwickTextView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/entwickTextView4"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Gib uns soviele Sterne wie du es für richtig hältst"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/entwickTextView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/entwickTextView5"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Und kommentiere mit Verbesserungsvorschlägen !"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/entwickTextView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/entwickTextView6"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:background="#00FF00"
+        android:text="Mehr apps/games von uns ?"
+        android:textColor="#000000"
+        android:textSize="25sp" />
+
+    <TextView
+        android:id="@+id/flondyTextView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/entwickTextView7"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="Gibts im App Store und in Google Play."
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/flondyTextView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondyTextView1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="center_horizontal"
+        android:text="Such doch einfach mal dort nach Flondy oder Flondy Dev."
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/flondyTextView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondyTextView2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Oder schau bei uns auf der Homepage nach :"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/flondygotobtn1"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="45dp"
+        android:layout_below="@id/flondyTextView3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:background="#FFFFFF"
+        android:onClick="gotodownloads"
+        android:text="http://flondy.com/downloads"
+        android:textColor="#3E75FF"
+        android:textSize="22sp" />
+
+    <View
+        android:id="@+id/flondycontentView1"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/flondy3d" />
+
+    <TextView
+        android:id="@+id/flondycontentTextView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondygotobtn1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:background="#00FF00"
+        android:text="Hier könnt ihr uns unterstützen :"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#000000"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/flondycontentButton1"
+        android:layout_width="wrap_content"
+        android:layout_height="45dp"
+        android:layout_below="@id/flondycontentTextView1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:background="#FFFFFF"
+        android:onClick="gotosupport"
+        android:text="http://flondy.com/support"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#3E75FF" />
+
+    <TextView
+        android:id="@+id/flondycontentTextView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondycontentButton1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="center_horizontal"
+        android:text="Und hier könnt ihr uns eine Kleinigkeit spenden :"
+        android:textAppearance="?android:attr/textAppearanceSmall"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/flondycontentButton2"
+        android:layout_width="wrap_content"
+        android:layout_height="45dp"
+        android:layout_below="@id/flondycontentTextView2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:background="#FFFFFF"
+        android:onClick="gotodonate"
+        android:text="http://flondy.com/donate"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#3E75FF" />
+
+    <TextView
+        android:id="@+id/flondycontentTextView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondycontentButton2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Damit wir weiterhin tolle Apps"
+        android:textAppearance="?android:attr/textAppearanceSmall"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/flondycontentTextView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondycontentTextView5"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="und Spiele für euch entwickeln können."
+        android:textAppearance="?android:attr/textAppearanceSmall"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/flondycontentTextView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondycontentTextView6"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:background="#00FF00"
+        android:text="Ihr wollt uns kontaktieren ?"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#000000"
+        android:textSize="26sp" />
+
+    <TextView
+        android:id="@+id/flondycontentTextView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondycontentTextView7"
+        android:layout_marginTop="20dp"
+        android:gravity="center_horizontal"
+        android:text="Fragen um Flondy und Support und zu allen Apps (auch bugmeldungen) bitte ausschließlich an :"
+        android:textAppearance="?android:attr/textAppearanceSmall"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/flondycontentButton3"
+        android:layout_width="wrap_content"
+        android:layout_height="60dp"
+        android:layout_below="@id/flondycontentTextView8"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:background="#FFFFFF"
+        android:onClick="gotoemailusgmail"
+        android:text="flondy.dev@gmail.com"
+        android:textColor="#3E75FF" />
+
+    <TextView
+        android:id="@+id/flondycontentTextView9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondycontentButton3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="center_horizontal"
+        android:text="Anfragen wie Verbesserungsvorschläge und co. und Anfragen zu komerziellen Dienstleistungen oder sonstigen Dingen bitte direkt an :"
+        android:textAppearance="?android:attr/textAppearanceSmall"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/flondycontentButton4"
+        android:layout_width="wrap_content"
+        android:layout_height="60dp"
+        android:layout_below="@id/flondycontentTextView9"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:background="#FFFFFF"
+        android:onClick="gotoemailusflondymail"
+        android:text="contact@flondy.com"
+        android:textColor="#3E75FF" />
+
+    <View
+        android:id="@+id/flondycontentView2"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@id/flondycontentTextView10"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/playstoreicon"
+        android:onClick="gotogplay" />
+    
+    <View
+        android:id="@+id/flondycontentView6"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_alignParentRight="true"
+        android:layout_below="@id/flondycontentTextView10"
+        android:layout_marginRight="25dp"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/appstoreicon_selector"
+        android:onClick="gotoastore" />
+
+    <View
+        android:id="@+id/flondycontentView3"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/textView1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/flondystoreicon"
+        android:onClick="gotoflondystore" />
+
+    <TextView
+        android:id="@+id/flondycontentTextView10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondycontentButton4"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:text="↓ ↓ ↓ ↓ ↓     Besuche uns     ↓ ↓ ↓ ↓ ↓ "
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/textView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@id/flondycontentView2"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="10dp"
+        android:text="In Google´s Playstore"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_below="@id/flondycontentView6"
+        android:layout_marginRight="5dp"
+        android:layout_marginTop="10dp"
+        android:text="In Apple´s Appstore"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/flondycontentTextView11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/flondycontentView3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Oder in unserem eigenen Store"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="#000000" />
+
+    <View
+        android:id="@+id/flondycontentView4"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_alignLeft="@+id/flondyTextView1"
+        android:layout_below="@+id/flondycontentView1"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/fb_selector"
+        android:onClick="gotofb" />
+
+    <View
+        android:id="@+id/flondycontentView5"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_alignRight="@+id/flondycontentTextView6"
+        android:layout_below="@+id/flondycontentView1"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/tw_selector"
+        android:onClick="gototw" />
+
+    <TextView
+        android:id="@+id/entwickTextView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/flondycontentView4"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:background="#00FF00"
+        android:text="Du magst unsere App ?"
+        android:textColor="#000000"
+        android:textSize="25sp" />
+
+</RelativeLayout>

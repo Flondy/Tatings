@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#000000"
+    android:orientation="vertical" >
+
+    <View
+        android:id="@+id/mainTextView1"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="60dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/head_selector"
+        android:onClick="showklick"
+        android:textColor="#FF0F00" />
+
+    <View
+        android:id="@+id/mainView1"
+        android:layout_width="70dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainTextView1"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/pircingoben" />
+
+    <View
+        android:id="@+id/mainView2"
+        android:layout_width="55dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainTextView1"
+        android:layout_toRightOf="@id/mainView1"
+        android:background="@drawable/pircingoben" />
+
+    <View
+        android:id="@+id/mainView3"
+        android:layout_width="55dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainTextView1"
+        android:layout_toLeftOf="@id/mainView1"
+        android:background="@drawable/pircingoben" />
+
+    <View
+        android:id="@+id/mainView4"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_below="@id/mainView1"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/icon_selector"
+        android:onClick="switchtotattoos" />
+
+    <View
+        android:id="@+id/mainView11"
+        android:layout_width="55dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainTextView1"
+        android:layout_toRightOf="@id/mainView2"
+        android:background="@drawable/pircingrechtsoben" />
+
+    <View
+        android:id="@+id/mainView8"
+        android:layout_width="55dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainTextView1"
+        android:layout_toLeftOf="@id/mainView3"
+        android:background="@drawable/pircinglinksoben" />
+
+    <View
+        android:id="@+id/mainView5"
+        android:layout_width="70dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainView4"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/pircingunten" />
+
+    <View
+        android:id="@+id/mainView7"
+        android:layout_width="55dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainView4"
+        android:layout_toLeftOf="@id/mainView5"
+        android:background="@drawable/pircingunten" />
+
+    <View
+        android:id="@+id/mainView6"
+        android:layout_width="55dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainView4"
+        android:layout_toRightOf="@id/mainView5"
+        android:background="@drawable/pircingunten" />
+
+    <View
+        android:layout_width="55dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainView4"
+        android:layout_toRightOf="@id/mainView6"
+        android:background="@drawable/pircingrechtsunten" />
+
+    <View
+        android:layout_width="55dp"
+        android:layout_height="44dp"
+        android:layout_below="@id/mainView4"
+        android:layout_toLeftOf="@id/mainView7"
+        android:background="@drawable/pircinglinksunten" />
+
+    <View
+        android:id="@+id/mainView12"
+        android:layout_width="44dp"
+        android:layout_height="65dp"
+        android:layout_below="@id/mainView11"
+        android:layout_toRightOf="@id/mainView4"
+        android:background="@drawable/pircingsrechts" />
+
+    <View
+        android:id="@+id/mainView9"
+        android:layout_width="44dp"
+        android:layout_height="65dp"
+        android:layout_below="@id/mainView8"
+        android:layout_toLeftOf="@id/mainView4"
+        android:background="@drawable/pircinglinks" />
+
+    <View
+        android:id="@+id/mainView10"
+        android:layout_width="44dp"
+        android:layout_height="70dp"
+        android:layout_below="@id/mainView9"
+        android:layout_toLeftOf="@id/mainView4"
+        android:background="@drawable/pircinglinks" />
+
+    <View
+        android:layout_width="44dp"
+        android:layout_height="65dp"
+        android:layout_below="@id/mainView10"
+        android:layout_toLeftOf="@id/mainView4"
+        android:background="@drawable/pircinglinks" />
+
+    <View
+        android:id="@+id/mainView13"
+        android:layout_width="44dp"
+        android:layout_height="70dp"
+        android:layout_below="@id/mainView12"
+        android:layout_toRightOf="@id/mainView4"
+        android:background="@drawable/pircingsrechts" />
+
+    <View
+        android:layout_width="44dp"
+        android:layout_height="65dp"
+        android:layout_below="@id/mainView13"
+        android:layout_toRightOf="@id/mainView4"
+        android:background="@drawable/pircingsrechts" />
+
+    <Button
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/morebutton_selector"
+        android:onClick="more" />
+
+</RelativeLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <Button
+        android:id="@+id/hochladenButton1"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/onlybutton_selector"
+        android:gravity="center_vertical|center_horizontal"
+        android:onClick="back"
+        android:text="Zurück"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FFFFFF" />
+
+    <ScrollView
+        android:id="@+id/hochladenscrollview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/hochladenButton1" />
+
+</RelativeLayout>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:onClick="nothere" >
+
+    <View
+        android:id="@+id/piercingcontentView1"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="170dp"
+        android:background="@drawable/leer1"
+        android:onClick="notyet" />
+
+    <View
+        android:id="@+id/piercingcontentView2"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_below="@id/piercingcontentView1"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/leer2"
+        android:onClick="notyet" />
+
+    <View
+        android:id="@+id/piercingcontentView3"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_below="@id/piercingcontentView2"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/leer3"
+        android:onClick="notyet" />
+
+    <View
+        android:id="@+id/abstandhalter"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_below="@id/piercingcontentView3" />
+
+    <Button
+        android:id="@+id/piercingbtn1"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/onlybutton_selector"
+        android:onClick="back"
+        android:text="Zurück"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/hochladebutton"
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_below="@id/piercingbtn1"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/onlybutton_selector"
+        android:onClick="upload"
+        android:text="Deine Tattoos/Piercings hochladen"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#005CF5" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/abstandhalter"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="35dp"
+        android:gravity="center_vertical|center_horizontal"
+        android:text="→ → Mehr Bilder ← ←"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#FFFFFF" />
+
+</RelativeLayout>

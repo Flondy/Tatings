@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF" >
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/textView1"
+        android:layout_marginTop="10dp"
+        android:gravity="center_horizontal"
+        android:text="Alle Inhalte dieser App sind Eigentum deren Urheber. Flondy Dev. nutzt zudem ausschließlich Inhalte die frei für Commerzielle Zwecke erhältlich sind oder die von Flondy Dev. für Commerzielle Zwecke gekauft wurden. Die App beinhaltet zudem auch viele Inhalte deren Urheber Flondy Dev. selbst ist und somit dem © Urheberrecht von Flondy Dev unterliegen. Jegliche Nachahmung welche Flondy imitieren sollen oder in irgendeiner weiße identisch mit Flondy sind oder sein sollen, sind strikt untersagt. Für gewährleistung aller Angaben in unseren Apps tragen wir keine Verantwortung. Der Rechtsweg ist ausgeschlossen. Wenn Resourcen für diese App verwendet worden sind und diese nicht Eigentum von Flondy Dev sind, stehen die Lizenznachweiße hier weiter unten als Links dargestellt."
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#000000"
+        android:textSize="25sp" />
+
+    <TextView
+        android:id="@+id/textView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="26dp"
+        android:text="Lizenz"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#000000"
+        android:textSize="40sp" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textView2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:gravity="center_horizontal"
+        android:text="Free Gold bullion Icon :"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#000000"
+        android:textSize="25sp" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textView3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="center_horizontal"
+        android:text="http://www.iconarchive.com/show/finance-icons-by-visualpharm/gold-bullion-icon.html"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="#000000"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/button1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textView4"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="center_horizontal"
+        android:onClick="gotoartist"
+        android:text="Backlink to VisualPharm Artist"
+        android:textAppearance="?android:attr/textAppearanceLarge" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/button1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:text="Freie Gold Sign Grafik"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColorLink="#000000" />
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textView5"
+        android:layout_centerHorizontal="true"
+        android:text="http://www.wpclipart.com/blanks/metal/gold_metal_sign.png.html"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColorLink="#000000" />
+
+</RelativeLayout>
